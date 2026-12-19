@@ -1,0 +1,1 @@
+import{b as i}from"./index-CYTVLBj8.js";const s=e=>i.get("/interviews",{params:e}).then(t=>t.data.data.interviews),r=e=>i.post("/interviews",e).then(t=>t.data.data.interview),v=(e,t)=>i.put(`/interviews/${e}`,t).then(a=>a.data.data.interview),w=e=>i.delete(`/interviews/${e}`);export{r as c,w as d,s as l,v as u};
