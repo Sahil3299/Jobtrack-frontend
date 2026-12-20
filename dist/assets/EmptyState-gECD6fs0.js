@@ -1,1 +1,0 @@
-import{j as s,B as i}from"./index-CYTVLBj8.js";function n({title:t="Nothing here yet",description:e,action:r}){return s.jsxs("div",{className:"empty-state",children:[s.jsx(i,{size:26}),s.jsx("h3",{children:t}),e&&s.jsx("p",{children:e}),r]})}export{n as E};

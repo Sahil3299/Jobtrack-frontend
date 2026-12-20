@@ -1,1 +1,0 @@
-import{j as r}from"./index-CYTVLBj8.js";function o({message:n="Something went wrong.",retry:t}){return r.jsxs("div",{className:"error-state",role:"alert",children:[r.jsx("p",{children:n}),t&&r.jsx("button",{className:"button button-secondary",onClick:t,children:"Try again"})]})}export{o as E};
